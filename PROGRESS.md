@@ -12,7 +12,7 @@ Last updated: 2026-08-06
 
 ### 2. Data Model
 - [ ] `users` table
-- [ ] `social_accounts` table (platform, page_id, ig_business_id, encrypted token, expiry)
+- [x] `social_accounts` table (platform, page_id, ig_business_id, encrypted token, expiry)
 - [ ] `posts` table (content, media, status, scheduled_at)
 - [ ] `post_targets` table
 
