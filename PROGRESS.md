@@ -23,9 +23,9 @@ Last updated: 2026-08-06
 - [ ] "Connect Account" UI + connected-state display
 
 ### 4. Post Creation & Scheduling
-- [ ] Post creation form (caption + image upload)
-- [ ] Schedule date/time picker
-- [ ] Store post as "Scheduled" in DB
+- [x] Post creation form (caption + image upload)
+- [x] Schedule date/time picker
+- [x] Store post as "Scheduled" in DB
 
 ### 5. Publishing
 - [ ] Scheduled Artisan command (runs every minute, finds due posts)
