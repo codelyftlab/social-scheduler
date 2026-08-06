@@ -46,3 +46,7 @@ Last updated: 2026-08-06
 - Stories, Reels, carousel posts
 - Analytics dashboard
 - Auto token refresh
+
+## Conventions
+- Use `softDeletes()` on `posts` and `social_accounts` tables
+- Skip `created_by`/`updated_by` for MVP (single-user); revisit if multi-user support is added in v2
