@@ -46,3 +46,7 @@ Last updated: 2026-08-06
 - Stories, Reels, carousel posts
 - Analytics dashboard
 - Auto token refresh
+
+## Known Issues / Blockers
+- Manual folder merge (temp-laravel → repo root) dropped resources/js/bootstrap.js — recreated manually, worth double-checking other files if similar issues appear.
+- Meta Developer App creation blocked: "unknown device" verification error on Facebook account. Retrying after 24-48h.
