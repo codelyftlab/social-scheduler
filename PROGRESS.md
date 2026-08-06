@@ -14,7 +14,7 @@ Last updated: 2026-08-06
 - [ ] `users` table
 - [ ] `social_accounts` table (platform, page_id, ig_business_id, encrypted token, expiry)
 - [x] `posts` table (content, media, status, scheduled_at)
-- [ ] `post_targets` table
+- [x] `post_targets` table
 
 ### 3. Auth (Facebook/Instagram Connection)
 - [ ] OAuth redirect flow implemented
